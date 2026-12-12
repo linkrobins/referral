@@ -13,7 +13,7 @@ An invite code referral system for [Flarum](https://flarum.org/) 2.0. Each membe
 - **Require a code (invite-only).** One admin switch makes a valid code mandatory for every new registration. Expired or unknown codes are always refused with a clear message, whether or not codes are required.
 - **Referral counts.** Each member's count shows on the Referrals tab, on their profile card, and in the profile navigation.
 - **Notification to the referrer.** When someone registers with a member's code, the referrer gets a forum alert and an email. Both are on by default and each can be turned off in the member's notification settings.
-- **Campaign codes.** Standalone codes that belong to no member, for social media or promotions. Each has a label, an optional expiry date, a use counter, and its own QR code. They count uses but credit no referrer. Admins create and delete them from the extension's settings page; deleting one stops it from working.
+- **Campaign codes.** Standalone codes that belong to no member, for social media or promotions. Each has a label, an optional expiry date, a use counter, and its own QR code. With Private Facade enabled, campaign QR codes open the signup page directly so the login redirect cannot strip the invite code. Download a new QR image to replace an older link. Campaigns count uses but credit no referrer. Admins create and delete them from the extension's settings page; deleting one stops it from working.
 - **Fair counting.** Using your own code does not count, and a person is only ever credited to one referrer.
 - **Private by design.** A member's code and the list of who they referred are visible only to that member and to admins.
 - **Translatable.** All text lives in a locale file.

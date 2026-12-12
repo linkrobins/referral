@@ -4,8 +4,8 @@
     "scripts": {
         "dev": "webpack --mode development --watch",
         "build": "webpack --mode production",
-        "format": "prettier --write admin.js forum.js qrModal.js",
-        "format-check": "prettier --check admin.js forum.js qrModal.js"
+        "format": "prettier --write admin.js forum.js qrModal.js campaignUrl.js campaignUrl.test.js",
+        "format-check": "prettier --check admin.js forum.js qrModal.js campaignUrl.js campaignUrl.test.js"
     },
     "devDependencies": {
         "@flarum/prettier-config": "^1.0.0",
